@@ -1,1 +1,314 @@
-{}
+{
+  "chunxiao": {
+    "poemId": "chunxiao",
+    "durationSec": 18.25,
+    "lines": [
+      {
+        "lineId": "chunxiao-l1",
+        "startSec": 5.82,
+        "endSec": 8.33
+      },
+      {
+        "lineId": "chunxiao-l2",
+        "startSec": 9.33,
+        "endSec": 11.49
+      },
+      {
+        "lineId": "chunxiao-l3",
+        "startSec": 12.49,
+        "endSec": 14.67
+      },
+      {
+        "lineId": "chunxiao-l4",
+        "startSec": 15.67,
+        "endSec": 18.25
+      }
+    ]
+  },
+  "yongliu": {
+    "poemId": "yongliu",
+    "durationSec": 21.91,
+    "lines": [
+      {
+        "lineId": "yongliu-l1",
+        "startSec": 5.0,
+        "endSec": 8.54
+      },
+      {
+        "lineId": "yongliu-l2",
+        "startSec": 9.54,
+        "endSec": 13.1
+      },
+      {
+        "lineId": "yongliu-l3",
+        "startSec": 14.1,
+        "endSec": 17.47
+      },
+      {
+        "lineId": "yongliu-l4",
+        "startSec": 18.47,
+        "endSec": 21.91
+      }
+    ]
+  },
+  "cunju": {
+    "poemId": "cunju",
+    "durationSec": 22.04,
+    "lines": [
+      {
+        "lineId": "cunju-l1",
+        "startSec": 4.76,
+        "endSec": 8.36
+      },
+      {
+        "lineId": "cunju-l2",
+        "startSec": 9.36,
+        "endSec": 12.87
+      },
+      {
+        "lineId": "cunju-l3",
+        "startSec": 13.87,
+        "endSec": 17.29
+      },
+      {
+        "lineId": "cunju-l4",
+        "startSec": 18.29,
+        "endSec": 22.05
+      }
+    ]
+  },
+  "xiaochi": {
+    "poemId": "xiaochi",
+    "durationSec": 23.9,
+    "lines": [
+      {
+        "lineId": "xiaochi-l1",
+        "startSec": 5.02,
+        "endSec": 8.88
+      },
+      {
+        "lineId": "xiaochi-l2",
+        "startSec": 9.88,
+        "endSec": 13.99
+      },
+      {
+        "lineId": "xiaochi-l3",
+        "startSec": 14.99,
+        "endSec": 18.75
+      },
+      {
+        "lineId": "xiaochi-l4",
+        "startSec": 19.75,
+        "endSec": 23.9
+      }
+    ]
+  },
+  "chishang": {
+    "poemId": "chishang",
+    "durationSec": 17.9,
+    "lines": [
+      {
+        "lineId": "chishang-l1",
+        "startSec": 4.74,
+        "endSec": 7.08
+      },
+      {
+        "lineId": "chishang-l2",
+        "startSec": 8.08,
+        "endSec": 10.73
+      },
+      {
+        "lineId": "chishang-l3",
+        "startSec": 11.73,
+        "endSec": 14.16
+      },
+      {
+        "lineId": "chishang-l4",
+        "startSec": 15.16,
+        "endSec": 17.9
+      }
+    ]
+  },
+  "xiaochujingcisi": {
+    "poemId": "xiaochujingcisi",
+    "durationSec": 27.13,
+    "lines": [
+      {
+        "lineId": "xiaochujingcisi-l1",
+        "startSec": 9.81,
+        "endSec": 13.27
+      },
+      {
+        "lineId": "xiaochujingcisi-l2",
+        "startSec": 14.27,
+        "endSec": 18.09
+      },
+      {
+        "lineId": "xiaochujingcisi-l3",
+        "startSec": 19.09,
+        "endSec": 22.55
+      },
+      {
+        "lineId": "xiaochujingcisi-l4",
+        "startSec": 23.55,
+        "endSec": 27.12
+      }
+    ]
+  },
+  "yonge": {
+    "poemId": "yonge",
+    "durationSec": 17.39,
+    "lines": [
+      {
+        "lineId": "yonge-l1",
+        "startSec": 4.92,
+        "endSec": 6.4
+      },
+      {
+        "lineId": "yonge-l2",
+        "startSec": 7.4,
+        "endSec": 9.91
+      },
+      {
+        "lineId": "yonge-l3",
+        "startSec": 10.91,
+        "endSec": 13.25
+      },
+      {
+        "lineId": "yonge-l4",
+        "startSec": 14.25,
+        "endSec": 17.39
+      }
+    ]
+  },
+  "jingyesi": {
+    "poemId": "jingyesi",
+    "durationSec": 17.22,
+    "lines": [
+      {
+        "lineId": "jingyesi-l1",
+        "startSec": 4.65,
+        "endSec": 7.0
+      },
+      {
+        "lineId": "jingyesi-l2",
+        "startSec": 8.0,
+        "endSec": 10.34
+      },
+      {
+        "lineId": "jingyesi-l3",
+        "startSec": 11.34,
+        "endSec": 13.64
+      },
+      {
+        "lineId": "jingyesi-l4",
+        "startSec": 14.64,
+        "endSec": 17.21
+      }
+    ]
+  },
+  "minnonger": {
+    "poemId": "minnonger",
+    "durationSec": 17.4,
+    "lines": [
+      {
+        "lineId": "minnonger-l1",
+        "startSec": 4.04,
+        "endSec": 6.48
+      },
+      {
+        "lineId": "minnonger-l2",
+        "startSec": 7.48,
+        "endSec": 10.02
+      },
+      {
+        "lineId": "minnonger-l3",
+        "startSec": 11.02,
+        "endSec": 13.62
+      },
+      {
+        "lineId": "minnonger-l4",
+        "startSec": 14.62,
+        "endSec": 17.4
+      }
+    ]
+  },
+  "shanxing": {
+    "poemId": "shanxing",
+    "durationSec": 19.53,
+    "lines": [
+      {
+        "lineId": "shanxing-l1",
+        "startSec": 4.22,
+        "endSec": 7.33
+      },
+      {
+        "lineId": "shanxing-l2",
+        "startSec": 8.33,
+        "endSec": 11.13
+      },
+      {
+        "lineId": "shanxing-l3",
+        "startSec": 12.13,
+        "endSec": 15.08
+      },
+      {
+        "lineId": "shanxing-l4",
+        "startSec": 16.08,
+        "endSec": 19.53
+      }
+    ]
+  },
+  "wanglushanpubu": {
+    "poemId": "wanglushanpubu",
+    "durationSec": 21.06,
+    "lines": [
+      {
+        "lineId": "wanglushanpubu-l1",
+        "startSec": 6.13,
+        "endSec": 9.26
+      },
+      {
+        "lineId": "wanglushanpubu-l2",
+        "startSec": 10.26,
+        "endSec": 13.21
+      },
+      {
+        "lineId": "wanglushanpubu-l3",
+        "startSec": 14.21,
+        "endSec": 16.94
+      },
+      {
+        "lineId": "wanglushanpubu-l4",
+        "startSec": 17.94,
+        "endSec": 21.06
+      }
+    ]
+  },
+  "jiangxue": {
+    "poemId": "jiangxue",
+    "durationSec": 17.6,
+    "lines": [
+      {
+        "lineId": "jiangxue-l1",
+        "startSec": 4.95,
+        "endSec": 7.72
+      },
+      {
+        "lineId": "jiangxue-l2",
+        "startSec": 8.72,
+        "endSec": 10.9
+      },
+      {
+        "lineId": "jiangxue-l3",
+        "startSec": 11.9,
+        "endSec": 14.01
+      },
+      {
+        "lineId": "jiangxue-l4",
+        "startSec": 15.01,
+        "endSec": 17.6
+      }
+    ]
+  }
+}

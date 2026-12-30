@@ -22,18 +22,18 @@
 
 ## 当前进度
 
-已完成 **阶段一：基础建设** 与 **阶段二：页面与核心功能** 并通过对应门禁；内容与媒体制作、系统集成、PWA 与部署测试仍在推进中。详见 [docs/ACCEPTANCE.md](docs/ACCEPTANCE.md) 与 [docs/PROJECT_LOG.md](docs/PROJECT_LOG.md)。
+已完成 **阶段一：基础建设**、**阶段二：页面与核心功能**，并产出阶段三媒体、阶段四集成与阶段五 PWA/部署/测试的全部工程成果。按需求方决策（D0-DEC-009）**先不上线，人工听审/校对/授权推迟到上线前**，当前阶段三—五停在 REVIEW，六阶段门禁在上线前统一复核。详见 [docs/ACCEPTANCE.md](docs/ACCEPTANCE.md) 与 [docs/PROJECT_LOG.md](docs/PROJECT_LOG.md)。
 
 |阶段|状态|
 |---|---|
 |一：基础建设（T001—T006）|已完成，门禁通过|
 |二：页面与核心功能（T007—T015，含 B 的 T016—T018）|已完成，门禁通过|
-|三：内容与媒体（T019—T023）|待制作|
-|四：系统集成（T024—T029）|待集成|
-|五：PWA、部署与测试（T030—T036）|待实施|
-|六：最终验收与发布（T037—T040）|待验收发布|
+|三：内容与媒体（T019—T023）|REVIEW：120 项正式媒体与实测时序齐备、机器校验通过；真人听审/插画校对/音频授权挂起至上线前|
+|四：系统集成（T024—T029）|REVIEW：正式数据/音频服务/资源集成与实测高亮验证通过|
+|五：PWA、部署与测试（T030—T036）|REVIEW：PWA 与离线缓存、Docker/Nginx/HTTPS 配置、31 项测试与兼容/性能实测完成|
+|六：最终验收与发布（T037—T040）|待上线授权后启动|
 
-已确立的接口与规范基线：[DATA_SPEC.md](docs/DATA_SPEC.md)（`DATA-1.0`）、[AUDIO_SPEC.md](docs/AUDIO_SPEC.md)（`AUDIO-1.0`）、[LEARNING_SPEC.md](docs/LEARNING_SPEC.md)（`LEARN-1.0`）、[UI_SPEC.md](docs/UI_SPEC.md)。唯一运行服务：`src/services/audio.ts`（AudioService）、`src/stores/learning.ts`（LearningStore）；`src/services/AudioService.ts` 与 `src/stores/LearningStore.ts` 为对应契约定义。12 首正式数据已就位于 `src/data/poems.json`；整首逐句高亮时序表 `src/data/audio-timing.json` 待阶段三实测填充。
+已确立的接口与规范基线：[DATA_SPEC.md](docs/DATA_SPEC.md)（`DATA-1.0`）、[AUDIO_SPEC.md](docs/AUDIO_SPEC.md)（`AUDIO-1.0`）、[LEARNING_SPEC.md](docs/LEARNING_SPEC.md)（`LEARN-1.0`）、[UI_SPEC.md](docs/UI_SPEC.md)。唯一运行服务：`src/services/audio.ts`（AudioService）、`src/stores/learning.ts`（LearningStore）；`src/services/AudioService.ts` 与 `src/stores/LearningStore.ts` 为对应契约定义。12 首正式数据已就位于 `src/data/poems.json`；整首逐句高亮实测时序表 `src/data/audio-timing.json` 已填充。
 
 ## 快速开始
 
@@ -47,7 +47,9 @@ npm run build     # 类型检查 + 生产构建，产物在 dist/
 npm run preview   # 本地预览生产构建
 ```
 
-已实测 `npm install`、`npm run dev`（三路由 HTTP 200）、`npm run typecheck`、`npm run build`、`npm run test`（16 项测试，覆盖数据校验、学习状态持久化/恢复/迁移、音频状态机）全部通过。更多兼容性/性能测试将在 T034—T036 补充。
+已实测 `npm install`、`npm run dev`（三路由 HTTP 200）、`npm run typecheck`、`npm run build`、`npm run test`（31 项测试，覆盖数据校验、学习状态持久化/恢复/迁移、音频状态机、媒体格式与时序、PWA 与部署配置集成）、`npm run validate:media`（120/120 通过）全部通过。兼容性与性能实测见 [docs/reports/T034/report.md](docs/reports/T034/report.md)。
+
+运行 `npm run validate:media` 校验 120 个媒体文件的存在性、WebP 尺寸、MP3（44.1kHz/128kbps/单声道）合规性与实测分句时序；清单、来源与授权边界见 `docs/reports/T023/media-manifest.md`。机器校验不替代人工听审，听审与授权证据须由真人在上线前填写（D0-DEC-009）。
 
 ## 目录结构
 
@@ -68,16 +70,15 @@ npm run preview   # 本地预览生产构建
 
 ## 部署说明
 
-当前为阶段一，Docker、Nginx 与 HTTPS 部署配置（T032、T033）**尚未创建**，线上发布（T040）需另行获得授权并具备目标环境与访问权限。
+Docker、Nginx 与 HTTPS 部署配置已就绪（T032、T033），详见 [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)。**当前未上线**（D0-DEC-009），本地镜像构建与容器路由/缓存头已实测通过，但不将本地构建视作线上部署；正式发布（T040）需需求方授权并具备目标环境与访问权限，且上线前须完成人工听审/插画校对/音频授权。
 
-规划中的部署方式：
+```bash
+docker compose up -d --build   # 构建并启动 Nginx 容器（HTTP）
+```
 
-1. `npm ci && npm run build` 生成静态产物 `dist/`。
-2. 由 Nginx 托管 `dist/`，并配置 SPA 路由回退（`try_files $uri $uri/ /index.html;`），确保 `/poem/:id`、`/mine` 详情页刷新可直达。
-3. 静态资源设置合理缓存与版本策略，音频按需加载；启用 HTTPS。
-4. Docker / Compose 构建与运行、缓存更新与回滚步骤将在 T032/T033 完成后补充到 [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) 与本文件。
-
-在部署配置完成前，不得将本地构建视作线上部署。
+- `nginx.conf` 配置 SPA 路由回退（`try_files $uri $uri/ /index.html;`）、缓存版本策略与 gzip；`nginx.https.conf` 为 HTTPS 模板（80→443 跳转、TLS、HSTS）。
+- PWA：`public/manifest.json` + `public/sw.js`（应用壳预缓存、离线回退、版本化更新）；生产构建自动注册 Service Worker。
+- HTTPS 证书申请与回滚步骤见 `docs/DEPLOYMENT.md`。
 
 ## 隐私
 

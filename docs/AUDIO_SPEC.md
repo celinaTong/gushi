@@ -77,6 +77,7 @@ type TimingTable = Record<string, FullAudioTiming>
 
 - 时序数据由 B 依据整首 MP3 的**实测波形/听审**确定，作为正式资源的一部分交付（建议与音频同目录或 `src/data/audio-timing.json`），C 提供加载与校验逻辑；具体存放路径在 T012/T021 由 C、B 确认后登记。
 - `timeupdate` 时以 `currentTimeSec` 命中唯一 `[startSec, endSec)` 区间设置 `activeLineId`；句间停顿保持上一句高亮或清空，由 A 与总负责人确定统一呈现并写入 UI_SPEC。
+- 整首开头报幕（诗名、朝代、作者）时段 `currentTimeSec` 小于第一句 `startSec`，未命中任何诗句区间，`activeLineId` 保持 `null`，不高亮诗句。
 - 单句模式 `activeLineId` 恒为所播 `lineId`。
 - 校验：`lines` 按诗句顺序、`startSec < endSec`、区间不重叠、末句 `endSec <= durationSec`；不满足时报资源校验失败，不以估算兜底。
 
@@ -93,7 +94,7 @@ type TimingTable = Record<string, FullAudioTiming>
 |语言|标准普通话，语速适合幼儿|
 |背景音乐|默认无|
 |音色|统一、自然、温柔|
-|整首|按诗句顺序朗读，句间停顿约 0.8—1.2 秒|
+|整首|开头先朗读诗名、朝代、作者（报幕），停顿约 0.8—1.2 秒后再按诗句顺序朗读正文；句间停顿约 0.8—1.2 秒|
 |单句|只朗读当前诗句，不含诗名和作者|
 
 逐文件人工听审并登记审阅人与结论，保留来源与合法使用证明；生成或转码成功不等于听审通过（见 `AGENT_CONTENT.md` 与 `agents.md` 第 7 节）。
