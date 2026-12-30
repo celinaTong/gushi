@@ -22,18 +22,18 @@
 
 ## 当前进度
 
-已完成 **阶段一：基础建设** 并通过阶段一门禁；页面、核心功能、正式内容与媒体、系统集成、PWA 与部署测试仍在推进中。详见 [docs/ACCEPTANCE.md](docs/ACCEPTANCE.md) 与 [docs/PROJECT_LOG.md](docs/PROJECT_LOG.md)。
+已完成 **阶段一：基础建设** 与 **阶段二：页面与核心功能** 并通过对应门禁；内容与媒体制作、系统集成、PWA 与部署测试仍在推进中。详见 [docs/ACCEPTANCE.md](docs/ACCEPTANCE.md) 与 [docs/PROJECT_LOG.md](docs/PROJECT_LOG.md)。
 
 |阶段|状态|
 |---|---|
 |一：基础建设（T001—T006）|已完成，门禁通过|
-|二：页面与核心功能（T007—T015）|待开发|
-|三：内容与媒体（T016—T023）|待制作|
+|二：页面与核心功能（T007—T015，含 B 的 T016—T018）|已完成，门禁通过|
+|三：内容与媒体（T019—T023）|待制作|
 |四：系统集成（T024—T029）|待集成|
 |五：PWA、部署与测试（T030—T036）|待实施|
 |六：最终验收与发布（T037—T040）|待验收发布|
 
-已确立的接口与规范基线：[DATA_SPEC.md](docs/DATA_SPEC.md)（`DATA-1.0`）、[AUDIO_SPEC.md](docs/AUDIO_SPEC.md)（`AUDIO-1.0`）、[LEARNING_SPEC.md](docs/LEARNING_SPEC.md)（`LEARN-1.0`）、[UI_SPEC.md](docs/UI_SPEC.md)。`src/services/AudioService.ts` 与 `src/stores/LearningStore.ts` 目前为接口契约定义，运行时实现分别在 T015、T014 提供。
+已确立的接口与规范基线：[DATA_SPEC.md](docs/DATA_SPEC.md)（`DATA-1.0`）、[AUDIO_SPEC.md](docs/AUDIO_SPEC.md)（`AUDIO-1.0`）、[LEARNING_SPEC.md](docs/LEARNING_SPEC.md)（`LEARN-1.0`）、[UI_SPEC.md](docs/UI_SPEC.md)。唯一运行服务：`src/services/audio.ts`（AudioService）、`src/stores/learning.ts`（LearningStore）；`src/services/AudioService.ts` 与 `src/stores/LearningStore.ts` 为对应契约定义。12 首正式数据已就位于 `src/data/poems.json`；整首逐句高亮时序表 `src/data/audio-timing.json` 待阶段三实测填充。
 
 ## 快速开始
 
@@ -47,7 +47,7 @@ npm run build     # 类型检查 + 生产构建，产物在 dist/
 npm run preview   # 本地预览生产构建
 ```
 
-阶段一已实测 `npm install`、`npm run dev`（HTTP 200）、`npm run typecheck`、`npm run build` 全部通过。测试命令将在 T034 核心功能测试建立后补充。
+已实测 `npm install`、`npm run dev`（三路由 HTTP 200）、`npm run typecheck`、`npm run build`、`npm run test`（16 项测试，覆盖数据校验、学习状态持久化/恢复/迁移、音频状态机）全部通过。更多兼容性/性能测试将在 T034—T036 补充。
 
 ## 目录结构
 

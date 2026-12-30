@@ -102,6 +102,23 @@
 
 **阶段一门禁结论（2026-12-30 13:58 +08:00）**：工程可启动/构建/类型检查；T003—T005 契约会审通过并批准为正式接口基线（`DATA-1.0`、`AUDIO-1.0`、`LEARN-1.0`）；UI 规范确定。**阶段一门禁通过，允许进入阶段二的正式接口集成。**
 
+|任务编号|审核范围|证据|结论|理由|整改项与期限|复验结果|
+|---|---|---|---|---|---|---|
+|T007|首页渲染与推荐/分类|`docs/reports/T007/report.md`；浏览器首页截图与 DOM|通过|12 首全部展示，推荐与分类正常，无 Mock|无|—|
+|T008|详情页逐句/高亮/交互|`docs/reports/T008/report.md`；浏览器 `/poem/chunxiao`|通过|逐句拼音解释齐全，收藏与已学习交互生效|无|—|
+|T009|我的页面与持久化|`docs/reports/T009/report.md`；浏览器刷新前后|通过|收藏/已学习/最近学习呈现且刷新保留（AC-013）|无|—|
+|T010|公共组件与全局样式|`docs/reports/T010/report.md`；浏览器渲染|通过|底部导航、卡片、播放条、占位图正常，无 JS 错误|无|—|
+|T011|三路由与导航裁决|`docs/reports/T011/report.md`；dev 三路由 HTTP 200|通过|`/`、`/poem/:id`、`/mine` 可用，D0-DEC-002 落地|无|—|
+|T012|正式数据加载与校验|`docs/reports/T012/report.md`；`tests/poems.test.ts`|通过|5 项测试通过，12 首 48 句全字段校验|无|—|
+|T013|收藏功能|`docs/reports/T013/report.md`；`tests/learning.test.ts`|通过|收藏切换与刷新恢复、AC-010|无|—|
+|T014|学习状态与恢复|`docs/reports/T014/report.md`；`tests/learning.test.ts`|通过|6 项测试通过，含损坏恢复/降级/迁移|无|—|
+|T015|音频播放服务|`docs/reports/T015/report.md`；`tests/audio.test.ts`|通过|5 项测试通过，互斥/复位/循环/重试/时序高亮|无|—|
+|T016|12 首正文整理|`docs/reports/T016/report.md`；`src/data/poems.json`|通过|严格 PRD 5.1 清单，ID 与路径符合契约|无|—|
+|T017|逐句拼音校对|`docs/reports/T017/pinyin-proofread.md`、`report.md`|通过|48 句结合语境校对，「斜」修正为 xié|无|—|
+|T018|儿童版解释|`docs/reports/T018/report.md`；`src/data/poems.json`|通过|12 条口语化解释，与正文对应|无|—|
+
+**阶段二门禁结论（2026-12-30 14:17 +08:00）**：首页/详情/我的及公共组件可用；唯一 AudioService 与唯一 LearningStore 可运行、学习状态可持久化（刷新验证）；正式诗词数据链路联通、Mock 不进入正式路径；`npm run test`（16/16）、`typecheck`、`build` 通过，浏览器三路由与核心交互无 JS 错误。**阶段二页面与核心功能门禁通过。** 注：媒体文件与实测分句时序属阶段三（T019—T023），整首逐句高亮需待 T021 实测时序填充后生效，当前不以估算兜底。
+
 ## 6. 缺陷记录
 
 > 字段：编号、关联需求/任务、复现步骤、预期/实际、环境、证据、严重程度、负责人、修复期限、修复版本、复验结论。
@@ -115,12 +132,23 @@
 |基线文档|`agents.md`、`PRD.md`、`TASKS.md`、`AGENT_MANAGER.md`、`agents/AGENT_*.md`|开工前已存在，只读基线（TASKS 仅追加执行跟踪区）|
 |启动工作安排|`C:\Users\Administrator\.codebuddy\plans\stellar-thunder-turing-1cCwaj4k.md`|用户已批准的总负责人启动工作安排|
 |管理台账|`docs/PROJECT_LOG.md`、`docs/ACCEPTANCE.md`|本日建立|
-|任务报告|`docs/reports/T001/`—`docs/reports/T006/`|阶段一六项任务工作报告|
+|任务报告|`docs/reports/T001/`—`docs/reports/T018/`|阶段一、阶段二各任务工作报告；含 `T017/pinyin-proofread.md` 拼音校对表|
 |接口规范|`docs/DATA_SPEC.md`、`docs/AUDIO_SPEC.md`、`docs/LEARNING_SPEC.md`、`docs/UI_SPEC.md`|阶段一接口与 UI 基线（DATA-1.0 / AUDIO-1.0 / LEARN-1.0）|
+|自动化测试|`tests/poems.test.ts`、`tests/learning.test.ts`、`tests/audio.test.ts`|16 项测试，覆盖数据校验、学习状态持久化/恢复/迁移、音频状态机|
 
 ---
 
 ## 8. 工作会话快照 / 日报
+
+### 2026-12-30（D2 阶段二完成快照，14:17 +08:00）
+
+- **当前阶段**：阶段二（页面与核心功能）已完成并通过门禁；准备进入阶段三（内容与媒体：插画与音频）及阶段四（系统集成）。
+- **已验收进展**：T007—T018 共 12 项 DONE（三页、公共组件、路由、正式数据、收藏/学习状态/音频服务、12 首正文拼音解释）；累计 T001—T018 全部 DONE。
+- **进行中任务**：无；T019—T023（封面、逐句插画、整首/单句音频、媒体校验）待启动。
+- **延期/阻塞**：无。音频与插画文件尚未生成，页面以占位图与错误重试温和降级，属阶段三计划内。
+- **质量与风险**：`npm run test` 16/16、typecheck、build 通过；浏览器三路由与收藏/已学习/刷新恢复实测通过，无 JS 错误。R-03/R-04（插画与音频资源）为下一阶段重点；整首逐句高亮待 T021 实测时序填充。
+- **需需求方决策事项**：无。
+- **下一步**：阶段三制作 12 张封面、逐句插画、整首与单句音频及实测分句时序与授权清单；随后阶段四集成正式资源并做移动端适配与异常处理。
 
 ### 2026-12-30（D1 阶段一完成快照）
 

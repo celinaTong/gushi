@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "poems": [
+    {
+      "id": "chunxiao",
+      "title": "春晓",
+      "author": "孟浩然",
+      "dynasty": "唐",
+      "category": "春天",
+      "cover": "/images/chunxiao/cover.webp",
+      "content": "春眠不觉晓，处处闻啼鸟。夜来风雨声，花落知多少。",
+      "explanation": "春天睡得香，不知不觉天就亮啦。醒来到处都能听见小鸟在唱歌。昨天夜里刮风又下雨，不知道有多少花瓣被吹落了呢。",
+      "fullAudio": "/audio/chunxiao/full.mp3",
+      "duration": 20,
+      "sort": 1,
+      "status": true,
+      "lines": [
+        { "lineId": "chunxiao-l1", "text": "春眠不觉晓", "pinyin": "chūn mián bù jué xiǎo", "illustration": "/images/chunxiao/chunxiao-l1.webp", "audio": "/audio/chunxiao/chunxiao-l1.mp3", "sort": 1 },
+        { "lineId": "chunxiao-l2", "text": "处处闻啼鸟", "pinyin": "chù chù wén tí niǎo", "illustration": "/images/chunxiao/chunxiao-l2.webp", "audio": "/audio/chunxiao/chunxiao-l2.mp3", "sort": 2 },
+        { "lineId": "chunxiao-l3", "text": "夜来风雨声", "pinyin": "yè lái fēng yǔ shēng", "illustration": "/images/chunxiao/chunxiao-l3.webp", "audio": "/audio/chunxiao/chunxiao-l3.mp3", "sort": 3 },
+        { "lineId": "chunxiao-l4", "text": "花落知多少", "pinyin": "huā luò zhī duō shǎo", "illustration": "/images/chunxiao/chunxiao-l4.webp", "audio": "/audio/chunxiao/chunxiao-l4.mp3", "sort": 4 }
+      ]
+    },
+    {
+      "id": "yongliu",
+      "title": "咏柳",
+      "author": "贺知章",
+      "dynasty": "唐",
+      "category": "春天",
+      "cover": "/images/yongliu/cover.webp",
+      "content": "碧玉妆成一树高，万条垂下绿丝绦。不知细叶谁裁出，二月春风似剪刀。",
+      "explanation": "高高的柳树像穿上了碧绿的衣裳，垂下千万条绿绿的丝带。这些细细的叶子是谁剪出来的呀？原来二月的春风就像一把小剪刀呢！",
+      "fullAudio": "/audio/yongliu/full.mp3",
+      "duration": 26,
+      "sort": 2,
+      "status": true,
+      "lines": [
+        { "lineId": "yongliu-l1", "text": "碧玉妆成一树高", "pinyin": "bì yù zhuāng chéng yī shù gāo", "illustration": "/images/yongliu/yongliu-l1.webp", "audio": "/audio/yongliu/yongliu-l1.mp3", "sort": 1 },
+        { "lineId": "yongliu-l2", "text": "万条垂下绿丝绦", "pinyin": "wàn tiáo chuí xià lǜ sī tāo", "illustration": "/images/yongliu/yongliu-l2.webp", "audio": "/audio/yongliu/yongliu-l2.mp3", "sort": 2 },
+        { "lineId": "yongliu-l3", "text": "不知细叶谁裁出", "pinyin": "bù zhī xì yè shuí cái chū", "illustration": "/images/yongliu/yongliu-l3.webp", "audio": "/audio/yongliu/yongliu-l3.mp3", "sort": 3 },
+        { "lineId": "yongliu-l4", "text": "二月春风似剪刀", "pinyin": "èr yuè chūn fēng sì jiǎn dāo", "illustration": "/images/yongliu/yongliu-l4.webp", "audio": "/audio/yongliu/yongliu-l4.mp3", "sort": 4 }
+      ]
+    },
+    {
+      "id": "cunju",
+      "title": "村居",
+      "author": "高鼎",
+      "dynasty": "清",
+      "category": "春天",
+      "cover": "/images/cunju/cover.webp",
+      "content": "草长莺飞二月天，拂堤杨柳醉春烟。儿童散学归来早，忙趁东风放纸鸢。",
+      "explanation": "二月里小草长高、黄莺飞舞，柳枝轻轻拂过河堤，像陶醉在春天的雾气里。小朋友们放学早早回家，赶紧趁着东风去放风筝啦！",
+      "fullAudio": "/audio/cunju/full.mp3",
+      "duration": 26,
+      "sort": 3,
+      "status": true,
+      "lines": [
+        { "lineId": "cunju-l1", "text": "草长莺飞二月天", "pinyin": "cǎo zhǎng yīng fēi èr yuè tiān", "illustration": "/images/cunju/cunju-l1.webp", "audio": "/audio/cunju/cunju-l1.mp3", "sort": 1 },
+        { "lineId": "cunju-l2", "text": "拂堤杨柳醉春烟", "pinyin": "fú dī yáng liǔ zuì chūn yān", "illustration": "/images/cunju/cunju-l2.webp", "audio": "/audio/cunju/cunju-l2.mp3", "sort": 2 },
+        { "lineId": "cunju-l3", "text": "儿童散学归来早", "pinyin": "ér tóng sàn xué guī lái zǎo", "illustration": "/images/cunju/cunju-l3.webp", "audio": "/audio/cunju/cunju-l3.mp3", "sort": 3 },
+        { "lineId": "cunju-l4", "text": "忙趁东风放纸鸢", "pinyin": "máng chèn dōng fēng fàng zhǐ yuān", "illustration": "/images/cunju/cunju-l4.webp", "audio": "/audio/cunju/cunju-l4.mp3", "sort": 4 }
+      ]
+    },
+    {
+      "id": "xiaochi",
+      "title": "小池",
+      "author": "杨万里",
+      "dynasty": "宋",
+      "category": "夏天",
+      "cover": "/images/xiaochi/cover.webp",
+      "content": "泉眼无声惜细流，树阴照水爱晴柔。小荷才露尖尖角，早有蜻蜓立上头。",
+      "explanation": "小泉眼静静地流着细细的水，树荫映在水面上真温柔。小荷叶刚刚露出尖尖的小角，就已经有蜻蜓停在上面啦！",
+      "fullAudio": "/audio/xiaochi/full.mp3",
+      "duration": 26,
+      "sort": 4,
+      "status": true,
+      "lines": [
+        { "lineId": "xiaochi-l1", "text": "泉眼无声惜细流", "pinyin": "quán yǎn wú shēng xī xì liú", "illustration": "/images/xiaochi/xiaochi-l1.webp", "audio": "/audio/xiaochi/xiaochi-l1.mp3", "sort": 1 },
+        { "lineId": "xiaochi-l2", "text": "树阴照水爱晴柔", "pinyin": "shù yīn zhào shuǐ ài qíng róu", "illustration": "/images/xiaochi/xiaochi-l2.webp", "audio": "/audio/xiaochi/xiaochi-l2.mp3", "sort": 2 },
+        { "lineId": "xiaochi-l3", "text": "小荷才露尖尖角", "pinyin": "xiǎo hé cái lù jiān jiān jiǎo", "illustration": "/images/xiaochi/xiaochi-l3.webp", "audio": "/audio/xiaochi/xiaochi-l3.mp3", "sort": 3 },
+        { "lineId": "xiaochi-l4", "text": "早有蜻蜓立上头", "pinyin": "zǎo yǒu qīng tíng lì shàng tóu", "illustration": "/images/xiaochi/xiaochi-l4.webp", "audio": "/audio/xiaochi/xiaochi-l4.mp3", "sort": 4 }
+      ]
+    },
+    {
+      "id": "chishang",
+      "title": "池上",
+      "author": "白居易",
+      "dynasty": "唐",
+      "category": "夏天",
+      "cover": "/images/chishang/cover.webp",
+      "content": "小娃撑小艇，偷采白莲回。不解藏踪迹，浮萍一道开。",
+      "explanation": "一个小娃娃撑着小船，偷偷采了白莲花回来。他还不知道要藏好痕迹，水面的浮萍被小船划开了一条长长的路呢！",
+      "fullAudio": "/audio/chishang/full.mp3",
+      "duration": 20,
+      "sort": 5,
+      "status": true,
+      "lines": [
+        { "lineId": "chishang-l1", "text": "小娃撑小艇", "pinyin": "xiǎo wá chēng xiǎo tǐng", "illustration": "/images/chishang/chishang-l1.webp", "audio": "/audio/chishang/chishang-l1.mp3", "sort": 1 },
+        { "lineId": "chishang-l2", "text": "偷采白莲回", "pinyin": "tōu cǎi bái lián huí", "illustration": "/images/chishang/chishang-l2.webp", "audio": "/audio/chishang/chishang-l2.mp3", "sort": 2 },
+        { "lineId": "chishang-l3", "text": "不解藏踪迹", "pinyin": "bù jiě cáng zōng jì", "illustration": "/images/chishang/chishang-l3.webp", "audio": "/audio/chishang/chishang-l3.mp3", "sort": 3 },
+        { "lineId": "chishang-l4", "text": "浮萍一道开", "pinyin": "fú píng yī dào kāi", "illustration": "/images/chishang/chishang-l4.webp", "audio": "/audio/chishang/chishang-l4.mp3", "sort": 4 }
+      ]
+    },
+    {
+      "id": "xiaochujingcisi",
+      "title": "晓出净慈寺送林子方",
+      "author": "杨万里",
+      "dynasty": "宋",
+      "category": "夏天",
+      "cover": "/images/xiaochujingcisi/cover.webp",
+      "content": "毕竟西湖六月中，风光不与四时同。接天莲叶无穷碧，映日荷花别样红。",
+      "explanation": "六月的西湖风光真不一样呀！碧绿的荷叶一直铺到天边，望不到头；阳光照着荷花，红得格外漂亮！",
+      "fullAudio": "/audio/xiaochujingcisi/full.mp3",
+      "duration": 26,
+      "sort": 6,
+      "status": true,
+      "lines": [
+        { "lineId": "xiaochujingcisi-l1", "text": "毕竟西湖六月中", "pinyin": "bì jìng xī hú liù yuè zhōng", "illustration": "/images/xiaochujingcisi/xiaochujingcisi-l1.webp", "audio": "/audio/xiaochujingcisi/xiaochujingcisi-l1.mp3", "sort": 1 },
+        { "lineId": "xiaochujingcisi-l2", "text": "风光不与四时同", "pinyin": "fēng guāng bù yǔ sì shí tóng", "illustration": "/images/xiaochujingcisi/xiaochujingcisi-l2.webp", "audio": "/audio/xiaochujingcisi/xiaochujingcisi-l2.mp3", "sort": 2 },
+        { "lineId": "xiaochujingcisi-l3", "text": "接天莲叶无穷碧", "pinyin": "jiē tiān lián yè wú qióng bì", "illustration": "/images/xiaochujingcisi/xiaochujingcisi-l3.webp", "audio": "/audio/xiaochujingcisi/xiaochujingcisi-l3.mp3", "sort": 3 },
+        { "lineId": "xiaochujingcisi-l4", "text": "映日荷花别样红", "pinyin": "yìng rì hé huā bié yàng hóng", "illustration": "/images/xiaochujingcisi/xiaochujingcisi-l4.webp", "audio": "/audio/xiaochujingcisi/xiaochujingcisi-l4.mp3", "sort": 4 }
+      ]
+    },
+    {
+      "id": "yonge",
+      "title": "咏鹅",
+      "author": "骆宾王",
+      "dynasty": "唐",
+      "category": "自然",
+      "cover": "/images/yonge/cover.webp",
+      "content": "鹅，鹅，鹅，曲项向天歌。白毛浮绿水，红掌拨清波。",
+      "explanation": "大白鹅呀大白鹅，弯着脖子朝天唱歌。白白的羽毛浮在绿绿的水上，红红的脚掌拨动着清清的水波，真可爱！",
+      "fullAudio": "/audio/yonge/full.mp3",
+      "duration": 18,
+      "sort": 7,
+      "status": true,
+      "lines": [
+        { "lineId": "yonge-l1", "text": "鹅，鹅，鹅", "pinyin": "é, é, é", "illustration": "/images/yonge/yonge-l1.webp", "audio": "/audio/yonge/yonge-l1.mp3", "sort": 1 },
+        { "lineId": "yonge-l2", "text": "曲项向天歌", "pinyin": "qū xiàng xiàng tiān gē", "illustration": "/images/yonge/yonge-l2.webp", "audio": "/audio/yonge/yonge-l2.mp3", "sort": 2 },
+        { "lineId": "yonge-l3", "text": "白毛浮绿水", "pinyin": "bái máo fú lǜ shuǐ", "illustration": "/images/yonge/yonge-l3.webp", "audio": "/audio/yonge/yonge-l3.mp3", "sort": 3 },
+        { "lineId": "yonge-l4", "text": "红掌拨清波", "pinyin": "hóng zhǎng bō qīng bō", "illustration": "/images/yonge/yonge-l4.webp", "audio": "/audio/yonge/yonge-l4.mp3", "sort": 4 }
+      ]
+    },
+    {
+      "id": "jingyesi",
+      "title": "静夜思",
+      "author": "李白",
+      "dynasty": "唐",
+      "category": "自然",
+      "cover": "/images/jingyesi/cover.webp",
+      "content": "床前明月光，疑是地上霜。举头望明月，低头思故乡。",
+      "explanation": "床前洒满了亮亮的月光，好像地上铺了一层白白的霜。抬起头看看圆圆的月亮，低下头就想起了远方的家。",
+      "fullAudio": "/audio/jingyesi/full.mp3",
+      "duration": 20,
+      "sort": 8,
+      "status": true,
+      "lines": [
+        { "lineId": "jingyesi-l1", "text": "床前明月光", "pinyin": "chuáng qián míng yuè guāng", "illustration": "/images/jingyesi/jingyesi-l1.webp", "audio": "/audio/jingyesi/jingyesi-l1.mp3", "sort": 1 },
+        { "lineId": "jingyesi-l2", "text": "疑是地上霜", "pinyin": "yí shì dì shàng shuāng", "illustration": "/images/jingyesi/jingyesi-l2.webp", "audio": "/audio/jingyesi/jingyesi-l2.mp3", "sort": 2 },
+        { "lineId": "jingyesi-l3", "text": "举头望明月", "pinyin": "jǔ tóu wàng míng yuè", "illustration": "/images/jingyesi/jingyesi-l3.webp", "audio": "/audio/jingyesi/jingyesi-l3.mp3", "sort": 3 },
+        { "lineId": "jingyesi-l4", "text": "低头思故乡", "pinyin": "dī tóu sī gù xiāng", "illustration": "/images/jingyesi/jingyesi-l4.webp", "audio": "/audio/jingyesi/jingyesi-l4.mp3", "sort": 4 }
+      ]
+    },
+    {
+      "id": "minnonger",
+      "title": "悯农（二）",
+      "author": "李绅",
+      "dynasty": "唐",
+      "category": "自然",
+      "cover": "/images/minnonger/cover.webp",
+      "content": "锄禾日当午，汗滴禾下土。谁知盘中餐，粒粒皆辛苦。",
+      "explanation": "中午太阳最晒的时候，农民伯伯还在给禾苗松土，汗珠一滴滴落进泥土里。谁知道我们碗里的每一粒米饭，都是辛辛苦苦种出来的呀，要爱惜粮食哦！",
+      "fullAudio": "/audio/minnonger/full.mp3",
+      "duration": 20,
+      "sort": 9,
+      "status": true,
+      "lines": [
+        { "lineId": "minnonger-l1", "text": "锄禾日当午", "pinyin": "chú hé rì dāng wǔ", "illustration": "/images/minnonger/minnonger-l1.webp", "audio": "/audio/minnonger/minnonger-l1.mp3", "sort": 1 },
+        { "lineId": "minnonger-l2", "text": "汗滴禾下土", "pinyin": "hàn dī hé xià tǔ", "illustration": "/images/minnonger/minnonger-l2.webp", "audio": "/audio/minnonger/minnonger-l2.mp3", "sort": 2 },
+        { "lineId": "minnonger-l3", "text": "谁知盘中餐", "pinyin": "shuí zhī pán zhōng cān", "illustration": "/images/minnonger/minnonger-l3.webp", "audio": "/audio/minnonger/minnonger-l3.mp3", "sort": 3 },
+        { "lineId": "minnonger-l4", "text": "粒粒皆辛苦", "pinyin": "lì lì jiē xīn kǔ", "illustration": "/images/minnonger/minnonger-l4.webp", "audio": "/audio/minnonger/minnonger-l4.mp3", "sort": 4 }
+      ]
+    },
+    {
+      "id": "shanxing",
+      "title": "山行",
+      "author": "杜牧",
+      "dynasty": "唐",
+      "category": "山水",
+      "cover": "/images/shanxing/cover.webp",
+      "content": "远上寒山石径斜，白云生处有人家。停车坐爱枫林晚，霜叶红于二月花。",
+      "explanation": "弯弯的石头小路伸向远远的深山，白云飘起的地方住着人家。我停下车来，是因为太喜欢傍晚的枫树林，经霜的枫叶比二月的春花还要红呢！",
+      "fullAudio": "/audio/shanxing/full.mp3",
+      "duration": 26,
+      "sort": 10,
+      "status": true,
+      "lines": [
+        { "lineId": "shanxing-l1", "text": "远上寒山石径斜", "pinyin": "yuǎn shàng hán shān shí jìng xié", "illustration": "/images/shanxing/shanxing-l1.webp", "audio": "/audio/shanxing/shanxing-l1.mp3", "sort": 1 },
+        { "lineId": "shanxing-l2", "text": "白云生处有人家", "pinyin": "bái yún shēng chù yǒu rén jiā", "illustration": "/images/shanxing/shanxing-l2.webp", "audio": "/audio/shanxing/shanxing-l2.mp3", "sort": 2 },
+        { "lineId": "shanxing-l3", "text": "停车坐爱枫林晚", "pinyin": "tíng chē zuò ài fēng lín wǎn", "illustration": "/images/shanxing/shanxing-l3.webp", "audio": "/audio/shanxing/shanxing-l3.mp3", "sort": 3 },
+        { "lineId": "shanxing-l4", "text": "霜叶红于二月花", "pinyin": "shuāng yè hóng yú èr yuè huā", "illustration": "/images/shanxing/shanxing-l4.webp", "audio": "/audio/shanxing/shanxing-l4.mp3", "sort": 4 }
+      ]
+    },
+    {
+      "id": "wanglushanpubu",
+      "title": "望庐山瀑布",
+      "author": "李白",
+      "dynasty": "唐",
+      "category": "山水",
+      "cover": "/images/wanglushanpubu/cover.webp",
+      "content": "日照香炉生紫烟，遥看瀑布挂前川。飞流直下三千尺，疑是银河落九天。",
+      "explanation": "太阳照着香炉峰，升起紫色的云雾；远远望去，瀑布像一条大白绸挂在山前。水流飞快地直冲下来，好像有三千尺那么长，让人以为是银河从天上落下来啦！",
+      "fullAudio": "/audio/wanglushanpubu/full.mp3",
+      "duration": 26,
+      "sort": 11,
+      "status": true,
+      "lines": [
+        { "lineId": "wanglushanpubu-l1", "text": "日照香炉生紫烟", "pinyin": "rì zhào xiāng lú shēng zǐ yān", "illustration": "/images/wanglushanpubu/wanglushanpubu-l1.webp", "audio": "/audio/wanglushanpubu/wanglushanpubu-l1.mp3", "sort": 1 },
+        { "lineId": "wanglushanpubu-l2", "text": "遥看瀑布挂前川", "pinyin": "yáo kàn pù bù guà qián chuān", "illustration": "/images/wanglushanpubu/wanglushanpubu-l2.webp", "audio": "/audio/wanglushanpubu/wanglushanpubu-l2.mp3", "sort": 2 },
+        { "lineId": "wanglushanpubu-l3", "text": "飞流直下三千尺", "pinyin": "fēi liú zhí xià sān qiān chǐ", "illustration": "/images/wanglushanpubu/wanglushanpubu-l3.webp", "audio": "/audio/wanglushanpubu/wanglushanpubu-l3.mp3", "sort": 3 },
+        { "lineId": "wanglushanpubu-l4", "text": "疑是银河落九天", "pinyin": "yí shì yín hé luò jiǔ tiān", "illustration": "/images/wanglushanpubu/wanglushanpubu-l4.webp", "audio": "/audio/wanglushanpubu/wanglushanpubu-l4.mp3", "sort": 4 }
+      ]
+    },
+    {
+      "id": "jiangxue",
+      "title": "江雪",
+      "author": "柳宗元",
+      "dynasty": "唐",
+      "category": "山水",
+      "cover": "/images/jiangxue/cover.webp",
+      "content": "千山鸟飞绝，万径人踪灭。孤舟蓑笠翁，独钓寒江雪。",
+      "explanation": "所有的山上都看不见鸟儿飞，所有的小路上都没有人的脚印。只有一叶小船上，披着蓑衣、戴着斗笠的老爷爷，独自在飘雪的江面上安静地钓鱼。",
+      "fullAudio": "/audio/jiangxue/full.mp3",
+      "duration": 20,
+      "sort": 12,
+      "status": true,
+      "lines": [
+        { "lineId": "jiangxue-l1", "text": "千山鸟飞绝", "pinyin": "qiān shān niǎo fēi jué", "illustration": "/images/jiangxue/jiangxue-l1.webp", "audio": "/audio/jiangxue/jiangxue-l1.mp3", "sort": 1 },
+        { "lineId": "jiangxue-l2", "text": "万径人踪灭", "pinyin": "wàn jìng rén zōng miè", "illustration": "/images/jiangxue/jiangxue-l2.webp", "audio": "/audio/jiangxue/jiangxue-l2.mp3", "sort": 2 },
+        { "lineId": "jiangxue-l3", "text": "孤舟蓑笠翁", "pinyin": "gū zhōu suō lì wēng", "illustration": "/images/jiangxue/jiangxue-l3.webp", "audio": "/audio/jiangxue/jiangxue-l3.mp3", "sort": 3 },
+        { "lineId": "jiangxue-l4", "text": "独钓寒江雪", "pinyin": "dú diào hán jiāng xuě", "illustration": "/images/jiangxue/jiangxue-l4.webp", "audio": "/audio/jiangxue/jiangxue-l4.mp3", "sort": 4 }
+      ]
+    }
+  ]
+}

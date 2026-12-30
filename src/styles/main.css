@@ -1,0 +1,120 @@
+/* 全局样式（T006 / UI_SPEC）：绘本式温暖柔和风格，360px 基准 */
+:root {
+  --bg: #FBF6EC;
+  --primary: #E8925A;
+  --primary-dark: #D97B42;
+  --accent: #8FB996;
+  --text: #4A3B32;
+  --text-sub: #8A796C;
+  --card: #FFFFFF;
+  --error: #D97757;
+  --border: #EFE3D0;
+  --radius: 18px;
+  --shadow: 0 4px 16px rgba(74, 59, 50, 0.08);
+  --nav-height: 64px;
+  --font: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 16px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#app {
+  max-width: 640px;
+  margin: 0 auto;
+  min-height: 100vh;
+  padding-bottom: calc(var(--nav-height) + env(safe-area-inset-bottom, 0px) + 16px);
+}
+
+button {
+  font-family: var(--font);
+  cursor: pointer;
+  border: none;
+  color: inherit;
+}
+
+.tap-target {
+  min-width: 48px;
+  min-height: 48px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.page-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.btn-primary {
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 24px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-primary:active {
+  background: var(--primary-dark);
+}
+
+.btn-ghost {
+  min-height: 48px;
+  padding: 0 18px;
+  border-radius: 24px;
+  background: var(--card);
+  border: 2px solid var(--border);
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.state-box {
+  text-align: center;
+  padding: 32px 20px;
+  color: var(--text-sub);
+}
+
+.state-box .state-emoji {
+  font-size: 40px;
+  margin-bottom: 8px;
+}
+
+.state-box .state-text {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.img-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #FCE9CF, #E7F2E6);
+  color: var(--text-sub);
+  font-size: 28px;
+  border-radius: 12px;
+}
