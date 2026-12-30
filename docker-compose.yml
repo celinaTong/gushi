@@ -6,7 +6,7 @@ services:
     container_name: gushi-kids
     restart: unless-stopped
     ports:
-      - "80:80"
+      - "6100:80"
     # HTTPS 证书就绪后，可取消注释并挂载 TLS 证书与含 443 的 nginx 配置
     # - "443:443"
     # volumes:

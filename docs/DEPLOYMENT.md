@@ -18,15 +18,15 @@ npm run validate:media   # 120 项媒体与实测时序校验，须通过
 已提供：`Dockerfile`（多阶段：node:20-alpine 构建 + nginx:1.27-alpine 托管）、`nginx.conf`、`docker-compose.yml`、`.dockerignore`。
 
 ```bash
-# 方式一：Compose
+# 方式一：Compose（默认映射宿主机 6100:80）
 docker compose up -d --build
 
 # 方式二：直接构建运行
 docker build -t gushi-kids:latest .
-docker run -d --name gushi-kids -p 80:80 --restart unless-stopped gushi-kids:latest
+docker run -d --name gushi-kids -p 6100:80 --restart unless-stopped gushi-kids:latest
 ```
 
-访问 `http://<服务器 IP>/`，应返回首页；`/poem/chunxiao`、`/mine` 刷新直达（由 `nginx.conf` 的 `try_files $uri $uri/ /index.html;` 保证）。
+访问 `http://<服务器 IP>:6100/`，应返回首页；`/poem/chunxiao`、`/mine` 刷新直达（由 `nginx.conf` 的 `try_files $uri $uri/ /index.html;` 保证）。
 
 ## 3. HTTPS 配置（T033）
 
